@@ -543,6 +543,33 @@
                   "path": "firmware/ttgo t display/ORIGINAL/1.0.40-33-gc/jade.bin"
                 }
               ]
+            },
+            {
+              "version": "1.0.42",
+              "path": "firmware/ttgo t display/ORIGINAL/1.0.42/jade.bin",
+              "baudRate": 921600,
+              "files": [
+                {
+                  "label": "Bootloader",
+                  "address": "0x1000",
+                  "path": "firmware/ttgo t display/ORIGINAL/1.0.42/bootloader.bin"
+                },
+                {
+                  "label": "Partition Table",
+                  "address": "0x9000",
+                  "path": "firmware/ttgo t display/ORIGINAL/1.0.42/partition-table.bin"
+                },
+                {
+                  "label": "OTA Data",
+                  "address": "0xE000",
+                  "path": "firmware/ttgo t display/ORIGINAL/1.0.42/ota_data_initial.bin"
+                },
+                {
+                  "label": "Application",
+                  "address": "0x10000",
+                  "path": "firmware/ttgo t display/ORIGINAL/1.0.42/jade.bin"
+                }
+              ]
             }
 
           ]
